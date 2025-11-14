@@ -1,5 +1,12 @@
 import React, { useState } from 'react';
 import { SafeAreaView, View, Text, TouchableOpacity, StyleSheet, ScrollView, TextInput, Alert } from 'react-native';
+import { Header } from 'react-native/Libraries/NewAppScreen';
+import {Footer  } from './components/Footer';
+import {Home} from './components/Home';
+import {About} from './components/About'; 
+import { setEnabled } from './components/Services';
+import {Contato} from './components/Contato'
+import { SafeAreaView, View, Text, TouchableOpacity, StyleSheet, ScrollView, TextInput, Alert } from 'react-native';
 
 //FORA LULA
 export default function App() {
